@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allwaysuptop LLC | Premium Furniture Installation & Luxury Travel Guides</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .tagline {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 0.3rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23e8e8e8" width="1200" height="600"/><text x="600" y="280" font-size="42" fill="%23999" text-anchor="middle" dominant-baseline="middle">Premium Services</text><text x="600" y="340" font-size="32" fill="%23aaa" text-anchor="middle" dominant-baseline="middle">Installation • Travel • Luxury</text></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 8rem 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+            margin: 0.5rem;
+        }
+        
+        .cta-button:hover {
+            background: #e85a2a;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #1e3c72;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-card h3 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .divider-section {
+            background: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 100%);
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        .divider-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .blog-section {
+            background: #f9f9f9;
+            padding: 4rem 0;
+        }
+        
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .blog-post {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        .blog-content {
+            padding: 1.5rem;
+        }
+        
+        .blog-post h3 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+        
+        .blog-date {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-section {
+            background: #1e3c72;
+            color: white;
+            padding: 4rem 0;
+        }
+        
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            text-align: center;
+        }
+        
+        .contact-item h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        footer {
+            background: #0d1f3c;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .services-grid, .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <div class="logo">Allwaysuptop LLC</div>
+                <div class="tagline">Premium Installation & Luxury Travel</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#installation">Installation</a></li>
+                <li><a href="#travel">Travel</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Excellence in Every Detail</h1>
+        <p>Premium Furniture Installation & Curated Luxury Travel Experiences</p>
+        <a href="#contact" class="cta-button">Get A Quote</a>
+        <a href="#travel" class="cta-button">Plan Your Adventure</a>
+    </section>
+    
+    <section id="installation" class="container">
+        <h2 class="section-title">Furniture Installation Services</h2>
+        <p class="section-subtitle">Serving Washington State & the West Coast</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>🏡 Custom Home Installation</h3>
+                <p>Expert installation for high-end residential properties throughout Washington and the West Coast. We handle every piece with precision and care, ensuring your luxury furniture is assembled perfectly.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🏢 Fully Furnished Condos</h3>
+                <p>Complete turnkey solutions for luxury condominiums. From bedroom suites to living room arrangements, we deliver flawless installations that meet the highest standards.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🏨 Hotel & Resort Projects</h3>
+                <p>Large-scale furniture installation for hospitality properties across the West Coast. We efficiently manage multi-room projects while maintaining exceptional attention to detail.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>⚡ Fast & Professional</h3>
+                <p>Timely service without compromising quality. We understand deadlines matter and work efficiently to complete your project on schedule.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🔧 Expert Assembly</h3>
+                <p>Skilled technicians with years of experience. We handle all furniture brands and types, from contemporary pieces to traditional craftsmanship.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>✨ White Glove Service</h3>
+                <p>Meticulous care from start to finish. We protect your property, clean up completely, and ensure your absolute satisfaction with every installation.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="divider-section">
+        <div class="container">
+            <h2>⛷️ Now Offering Luxury Travel Guides</h2>
+            <p style="font-size: 1.2rem;">Curated outdoor adventures and premium travel experiences</p>
+        </div>
+    </section>
+    
+    <section id="travel" class="container">
+        <h2 class="section-title">Travel Guide Services</h2>
+        <p class="section-subtitle">Outdoor Adventures & Luxury Experiences</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>⛷️ Ski Resort Experiences</h3>
+                <p>Access to premier ski resorts across the West Coast and beyond. We arrange luxury accommodations, lift tickets, equipment rentals, and VIP experiences at top mountain destinations.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🏔️ Outdoor Adventure Trips</h3>
+                <p>Guided outdoor adventures including hiking, mountain biking, water sports, and wilderness experiences. Perfect for those seeking authentic Pacific Northwest adventures.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🎉 Group Events & Retreats</h3>
+                <p>Corporate retreats, team building events, and large group travel coordination. We handle all logistics for seamless group experiences from 10 to 100+ people.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🌟 Luxury Travel Planning</h3>
+                <p>High-end travel experiences tailored to your preferences. From boutique hotels to exclusive resorts, we curate unforgettable luxury getaways.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🗺️ Custom Itineraries</h3>
+                <p>Personalized trip planning based on your interests and timeline. Whether it's a weekend getaway or extended vacation, we design the perfect adventure.</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>🎿 Seasonal Packages</h3>
+                <p>Winter ski trips, summer mountain escapes, and year-round outdoor experiences. We know the best times and places for every type of adventure.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Latest Insights</h2>
+            <div class="blog-grid">
+                <article class="blog-post">
+                    <div class="blog-image">Installation Tips</div>
+                    <div class="blog-content">
+                        <h3>5 Tips for Preparing Your Space for Furniture Installation</h3>
+                        <p class="blog-date">January 5, 2026</p>
+                        <p>Planning a furniture installation? Proper preparation ensures a smooth process. Clear pathways, measure doorways, and protect your floors. Our team works with you to coordinate timing and logistics for seamless delivery and setup.</p>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">Ski Resort Guide</div>
+                    <div class="blog-content">
+                        <h3>Top 5 West Coast Ski Resorts for Your Next Winter Getaway</h3>
+                        <p class="blog-date">March 1, 2026</p>
+                        <p>Discover the best ski destinations from Washington to California. From powder-filled slopes at Stevens Pass to luxury at Sun Valley, we break down what makes each resort special and how to plan the perfect ski vacation.</p>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">Group Travel</div>
+                    <div class="blog-content">
+                        <h3>Planning the Perfect Corporate Retreat: A Complete Guide</h3>
+                        <p class="blog-date">February 20, 2026</p>
+                        <p>Corporate retreats strengthen teams and boost morale. Learn how to choose the right location, plan engaging activities, and coordinate logistics for groups of any size. We share insider tips from years of event planning experience.</p>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">Professional Service</div>
+                    <div class="blog-content">
+                        <h3>Why Professional Installation Matters for Luxury Furniture</h3>
+                        <p class="blog-date">December 28, 2025</p>
+                        <p>High-end furniture requires expert handling. Improper assembly can void warranties and damage expensive pieces. Professional installers bring specialized tools, experience, and insurance protection to every job.</p>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">Pacific Northwest</div>
+                    <div class="blog-content">
+                        <h3>Hidden Gems: Outdoor Adventures in Washington State</h3>
+                        <p class="blog-date">January 15, 2026</p>
+                        <p>Beyond the popular trails lie incredible hidden adventures. Explore lesser-known hiking routes, secluded camping spots, and breathtaking viewpoints that locals love. Your guide to authentic Pacific Northwest experiences.</p>
+                    </div>
+                </article>
+                
+                <article class="blog-post">
+                    <div class="blog-image">Hotel Projects</div>
+                    <div class="blog-content">
+                        <h3>Hotel Furniture Installation: What Property Managers Need to Know</h3>
+                        <p class="blog-date">December 20, 2025</p>
+                        <p>Managing a hotel renovation or new property? Coordinating furniture installation across multiple rooms requires careful planning. Learn how our systematic approach minimizes downtime and delivers consistent results.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="contact-section">
+        <div class="container contact-content">
+            <h2 class="section-title" style="color: white;">Ready to Get Started?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Contact us for furniture installation or travel planning</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>📞 Phone</h4>
+                    <p>(509) 550-3321</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h4>📍 Service Area</h4>
+                    <p>Washington State & West Coast</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h4>🏢 Business</h4>
+                    <p>Allwaysuptop LLC</p>
+                </div>
+            </div>
+            
+            <a href="tel:5095503321" class="cta-button" style="margin-top: 2rem;">Call (509) 550-3321</a>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 Allwaysuptop LLC. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Premium Furniture Installation & Luxury Travel Services | Washington State & West Coast</p>
+    </footer>
+</body>
+</html>
